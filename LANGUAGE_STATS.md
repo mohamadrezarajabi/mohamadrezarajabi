@@ -1,24 +1,25 @@
 # Repository language chart
 
-The profile language chart is generated locally by `scripts/update-language-stats.py`.
+The profile's donut chart is generated from GitHub language byte statistics.
 
-## Requirements
+## Data scope and privacy
 
-- Python 3.9+
-- [GitHub CLI](https://cli.github.com/)
+- Includes every **public repository owned by this account**, including forks.
+- Does **not** query, clone, or otherwise access private repositories.
+- Private-repository language totals can be included only if you manually add aggregate byte counts to `private-language-totals.json`. Do not add source code, tokens, or credentials.
+- No repository source files are downloaded. The chart is a locally generated SVG.
 
-## Generate or refresh the chart
+Because private repositories are intentionally excluded from automatic collection, the chart will not represent private-project language usage unless you supply those aggregate numbers yourself.
 
-1. Install GitHub CLI and sign in:
-   ```bash
-   gh auth login
-   ```
-2. From the repository root, run:
-   ```bash
-   python scripts/update-language-stats.py
-   ```
-3. Commit the updated `language-stats.svg` and `README.md`.
+## Generate locally
 
-The script asks GitHub for each owned repository's language byte statistics. It includes public and private repositories and forks, but does not clone repositories or download source files. Private repository source code is not sent to any chart-hosting service. Your GitHub CLI authentication stays on your computer; never commit a token or add it to the repository.
+Requirements: Python 3.9+ and [GitHub CLI](https://cli.github.com/).
 
-GitHub's language endpoint reports byte totals by language. The donut shows each language as a percentage of the combined totals across all owned repositories.
+```bash
+gh auth login
+python scripts/update-language-stats.py
+```
+
+The script calls the GitHub language-metadata endpoint for public repositories and writes `language-stats.svg`. Commit the updated SVG to refresh the profile chart.
+
+The percentages are based on GitHub's reported language byte totals, not repository counts or skill level.
