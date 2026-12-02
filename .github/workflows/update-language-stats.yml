@@ -1,0 +1,34 @@
+name: Update repository language chart
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update-language-stats.py"
+      - ".github/workflows/update-language-stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-chart:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate language chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update-language-stats.py
+
+      - name: Commit updated chart
+        run: |
+          if ! git diff --quiet -- language-stats.svg; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add language-stats.svg
+            git commit -m "Update repository language chart"
+            git push
+          fi
