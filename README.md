@@ -41,9 +41,11 @@ A passionate web developer from Iran 🇮🇷 — building things with code.
 
 ## 📊 GitHub Stats
 
+![Repository Languages](./language-stats.svg)
+
 ![Stats](https://github-readme-stats.vercel.app/api?username=mohamadrezarajabi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohamadrezarajabi&theme=tokyonight&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohamadrezajabi&theme=tokyonight&hide_border=true)
 
 ---
 
