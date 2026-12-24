@@ -4,6 +4,8 @@ A passionate web developer from Iran 🇮🇷 — building things with code.
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamadrezarajadi87@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohamadrezarajabi)
+[![Website](https://img.shields.io/badge/Website-mohamadrezarajabi.ir-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamadrezarajabi.ir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamad-reza-rajabi-290459415/)
 
 ![3D Contrib](./profile-3d-contrib/profile-night-rainbow.svg)
 
